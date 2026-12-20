@@ -5,11 +5,12 @@ const education = [
     degree: "B.Sc – Computer Science (Data Science & Analytics)",
     school: "Manikam Ramaswami College of Arts and Science",
     period: "2024 – 2027",
+    detail: "CGPA: 8.5/10",
   },
   {
     degree: "Higher Secondary School Certificate (ISC)",
     school: "VMJ Higher Secondary School, Madurai",
-    period: "2010 – 2024",
+    period: "2024",
   },
 ];
 
@@ -29,6 +30,7 @@ const EducationSection = () => (
               <h3 className="font-semibold text-lg">{edu.degree}</h3>
               <p className="text-muted-foreground">{edu.school}</p>
               <p className="text-sm font-mono text-primary mt-1">{edu.period}</p>
+              {edu.detail && <p className="text-sm text-secondary-foreground/80 mt-1">{edu.detail}</p>}
             </div>
           </div>
         ))}

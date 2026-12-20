@@ -2,12 +2,12 @@ import { Trophy } from "lucide-react";
 
 const achievements = [
   {
-    title: "Oracle APEX Hackathon",
-    org: "AdroIT Technologies (Naan Mudhalvan Program)",
+    title: "NPTEL Java Programming: Elite Gold with 99% (Top 5%)",
+    org: "Academic achievement",
   },
   {
-    title: "Game-a-thon'25",
-    org: "ArrowDev Club, SRM Institute of Science and Technology",
+    title: "GATEWAYS 2026",
+    org: "Participated in a 24-hour international hackathon at CHRIST University, Bangalore, and built DevOps Copilot.",
   },
 ];
 

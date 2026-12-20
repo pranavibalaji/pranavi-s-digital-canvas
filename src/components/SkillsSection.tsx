@@ -1,35 +1,58 @@
-import { Code2, Database, Globe, Settings, Terminal, Shield } from "lucide-react";
+import { Bot, Code2, Database, Globe, Handshake, LineChart, Settings, Terminal, Wrench } from "lucide-react";
 
 const skillGroups = [
   {
     icon: Globe,
-    title: "Web Development",
-    skills: ["HTML5", "CSS3", "Bootstrap", "MongoDB", "Express.js", "React.js", "Node.js"],
+    title: "Frontend",
+    skills: ["React.js", "HTML5", "CSS3", "Bootstrap", "Responsive Web Design"],
   },
   {
     icon: Terminal,
-    title: "Programming Languages",
-    skills: ["Java", "Python", "C", "JavaScript (ES6+)"],
+    title: "Languages",
+    skills: ["JavaScript (ES6+)", "Python", "Java", "C"],
   },
   {
     icon: Code2,
-    title: "API Development",
-    skills: ["RESTful APIs", "Postman", "Authentication", "Validation"],
+    title: "Backend & APIs",
+    skills: ["Node.js", "Express.js", "FastAPI", "RESTful APIs", "JWT Authentication", "RBAC"],
   },
   {
     icon: Database,
     title: "Databases",
-    skills: ["SQL", "MongoDB (Beginner)"],
+    skills: ["MongoDB", "MongoDB Atlas", "SQL", "Redis", "ChromaDB"],
+  },
+  {
+    icon: Bot,
+    title: "AI Integration",
+    skills: ["Gemini API", "LangGraph"],
+  },
+  {
+    icon: LineChart,
+    title: "Data Visualization",
+    skills: ["Tableau"],
+  },
+  {
+    icon: Wrench,
+    title: "Developer Tools",
+    skills: ["Git", "GitHub", "Postman", "Visual Studio Code"],
   },
   {
     icon: Settings,
-    title: "Tools & Platforms",
-    skills: ["VS Code", "Git/GitHub", "Postman", "MongoDB Atlas"],
+    title: "Core Concepts",
+    skills: ["CRUD Operations", "Modularization", "Backend Optimization"],
   },
   {
-    icon: Shield,
-    title: "Software Engineering",
-    skills: ["Modularization", "Backend Optimization", "Role-Based Access Control"],
+    icon: Handshake,
+    title: "Professional & Customer Skills",
+    skills: [
+      "Verbal & Written Communication",
+      "Client Interaction & Customer Support",
+      "Analytical Thinking & Problem-Solving",
+      "Teamwork & Collaboration",
+      "Adaptability & Quick Learning",
+      "Time Management & Task Prioritization",
+      "Professional Etiquette",
+    ],
   },
 ];
 

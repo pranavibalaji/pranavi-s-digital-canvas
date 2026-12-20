@@ -1,13 +1,12 @@
 import { Award } from "lucide-react";
 
 const certs = [
+  { name: "AI & ML using Python", issuer: "NPTEL+" },
   { name: "Python for Data Science", issuer: "NPTEL" },
   { name: "Introduction to Machine Learning", issuer: "NPTEL" },
-  { name: "AI & ML using Python", issuer: "NPTEL+" },
   { name: "Real-Time Operating Systems", issuer: "NPTEL" },
   { name: "English Language for Competitive Exams (Elite Silver)", issuer: "NPTEL" },
-  { name: "Java Programming Fundamentals", issuer: "Infosys Springboard" },
-  { name: "Excel (Beginner & Advanced)", issuer: "Infosys Springboard" },
+  { name: "Advanced Excel", issuer: "Infosys Springboard" },
 ];
 
 const CertificationsSection = () => (

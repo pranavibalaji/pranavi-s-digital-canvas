@@ -8,6 +8,7 @@ const navItems = [
   { label: "Education", href: "#education" },
   { label: "Projects", href: "#projects" },
   { label: "Certifications", href: "#certifications" },
+  { label: "Achievements", href: "#achievements" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -28,12 +29,12 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4 px-4">
-        <a href="#about" className="font-mono text-lg font-semibold text-primary glow-text">
-          {"<Pranavi />"}
+        <a href="#about" className="text-base sm:text-lg font-semibold tracking-wide text-primary glow-text">
+          Pranavi NKB
         </a>
 
         {/* Desktop */}
-        <ul className="hidden md:flex items-center gap-6">
+        <ul className="hidden lg:flex items-center gap-4 xl:gap-6">
           {navItems.map((item) => (
             <li key={item.href}>
               <a
@@ -48,8 +49,10 @@ const Navbar = () => {
 
         {/* Mobile toggle */}
         <button
-          className="md:hidden text-foreground"
+          className="lg:hidden text-foreground"
           onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -57,7 +60,7 @@ const Navbar = () => {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-card/95 backdrop-blur-md border-b border-border">
+        <div className="lg:hidden bg-card/95 backdrop-blur-md border-b border-border">
           <ul className="flex flex-col items-center gap-4 py-6">
             {navItems.map((item) => (
               <li key={item.href}>
